@@ -42,8 +42,11 @@ Estimated 40HQ Max Cartons = floor(68.0 / Carton_CBM)
 ```
 
 ## Related Engineering Notes
+- [Wholesale Powder-Coated Tumbler Blanks for Laser Engraving (500-pc MOQ)](https://oemwaterbottles.com/laser-engraving-tumbler-blanks-wholesale-guide)
+- [41-Second Wuyi Drinkware Factory Shop-Floor Video Tour](https://oemwaterbottles.com/factory-video-tour)
 - [304 (18/8) vs 316 Stainless Steel Liners for Drinkware](https://oemwaterbottles.com/304-vs-316-stainless-steel-tumblers)
 - [Powder Coating vs Spray Painting Durability & Laser Contrast](https://oemwaterbottles.com/powder-coating-vs-spray-painting-stainless-tumblers)
+- [Amazon FBA Custom Water Bottle Packaging & Carton CBM Guide](https://oemwaterbottles.com/amazon-fba-custom-water-bottle-guide)
 - [Full 64-Model Printable OEM Specification Table](https://oemwaterbottles.com/catalog)
 
 ## 4. Full 64-Model Machine-Readable Dataset
