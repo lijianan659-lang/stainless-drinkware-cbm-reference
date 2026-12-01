@@ -1,0 +1,26 @@
+{
+  "dataset": "Powder-Coated Stainless Steel Tumbler Rotary Laser Engraving Benchmark Settings & 12-Flagship Dimensions",
+  "version": "2.0.0",
+  "updated": "2026-12-01",
+  "manufacturer": "Zhejiang Qualflask Industry And Trade Co., Ltd. (Wuyi, Zhejiang, China)",
+  "interactive_calculator": "https://oemwaterbottles.com/oem-drinkware-landed-cost-laser-spec-tools",
+  "blank_wholesale_guide": "https://oemwaterbottles.com/laser-engraving-tumbler-blanks-wholesale-guide",
+  "laser_profiles": [
+    { "laser_type": "CO2 Glass/RF 40W-60W", "speed_mm_s": "260-340", "power_pct": "32-45%", "line_interval_mm": 0.085, "dpi": 300, "notes": "1 pass + 70% IPA or melamine sponge wipe" },
+    { "laser_type": "CO2 High-Power 80W-100W", "speed_mm_s": "350-450", "power_pct": "22-32%", "line_interval_mm": 0.085, "dpi": 300, "notes": "1 fast pass above tube firing threshold" },
+    { "laser_type": "Fiber / MOPA Galvo 20W-30W", "speed_mm_s": "1600-2200", "power_pct": "45-65%", "line_interval_mm": 0.05, "frequency_khz": "35-60", "notes": "Cross-hatch strip pass + optional 15% polish pass" },
+    { "laser_type": "Fiber / MOPA Galvo 50W-60W", "speed_mm_s": "2400-3200", "power_pct": "30-45%", "line_interval_mm": 0.06, "frequency_khz": "45-80", "notes": "Single high-speed rotary Galvo pass" },
+    { "laser_type": "Blue Diode 450nm 20W", "speed_mm_s": "95-140", "power_pct": "65-85%", "line_interval_mm": 0.08, "dpi": 318, "notes": "Low-flow air assist ON; wipe ash with IPA" },
+    { "laser_type": "Blue Diode 450nm 40W", "speed_mm_s": "160-230", "power_pct": "50-70%", "line_interval_mm": 0.08, "dpi": 318, "notes": "Single clean pass down to bright 201 steel" }
+  ],
+  "flagship_blank_skus": [
+    { "sku": "S12001VH", "capacity": "40 oz (1200 ml)", "upper_rotary_diameter_mm": 98, "height_mm": 288, "fits_75mm_cup_holder": true, "load_20ft": 7080, "load_40hq": 18000, "url": "https://oemwaterbottles.com/products/40oz-handled-tumbler-s12001vh" },
+    { "sku": "S9001VH", "capacity": "30 oz (900 ml)", "upper_rotary_diameter_mm": 90, "height_mm": 260, "fits_75mm_cup_holder": true, "load_20ft": 9360, "load_40hq": 24000, "url": "https://oemwaterbottles.com/products/30oz-handled-tumbler-s9001vh" },
+    { "sku": "S6009V", "capacity": "20 oz (600 ml) Handled", "upper_rotary_diameter_mm": 88, "height_mm": 200, "fits_75mm_cup_holder": true, "load_20ft": 12960, "load_40hq": 33000, "url": "https://oemwaterbottles.com/products/20oz-handled-tumbler-s6009v" },
+    { "sku": "S60010V", "capacity": "20 oz (600 ml) Handleless", "upper_rotary_diameter_mm": 88, "height_mm": 200, "fits_75mm_cup_holder": true, "load_20ft": 12960, "load_40hq": 33000, "url": "https://oemwaterbottles.com/products/20oz-coffee-tumbler-s60010v" },
+    { "sku": "S4751V", "capacity": "16 oz (470 ml) Commuter", "upper_rotary_diameter_mm": 85, "height_mm": 155, "fits_75mm_cup_holder": true, "load_20ft": 22272, "load_40hq": 56544, "url": "https://oemwaterbottles.com/products/16oz-coffee-cup-s4751v" },
+    { "sku": "S3751V", "capacity": "12 oz (375 ml) Barista", "upper_rotary_diameter_mm": 82, "height_mm": 125, "fits_75mm_cup_holder": true, "load_20ft": 29712, "load_40hq": 75384, "url": "https://oemwaterbottles.com/products/12oz-coffee-cup-s3751v" },
+    { "sku": "S5007V", "capacity": "17 oz (500 ml) Slim Bottle", "upper_rotary_diameter_mm": 72, "height_mm": 217, "fits_75mm_cup_holder": true, "load_20ft": 18000, "load_40hq": 45600, "url": "https://oemwaterbottles.com/products/17oz-journey-bottle-s5007v" },
+    { "sku": "S9608V", "capacity": "32 oz (960 ml) Wide Mouth", "upper_rotary_diameter_mm": 92, "height_mm": 290, "fits_75mm_cup_holder": false, "load_20ft": 7000, "load_40hq": 17700, "url": "https://oemwaterbottles.com/products/32oz-sports-bottle-s9608v" }
+  ]
+}
