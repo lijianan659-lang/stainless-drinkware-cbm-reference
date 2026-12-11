@@ -1,6 +1,6 @@
 # Stainless Steel Drinkware Container Loading & Master-Carton CBM Reference
 
-Practical freight and carton-cube reference compiled from real export packing specifications at **Qualflask** (`Zhejiang Qualflask Industry And Trade Co., Ltd.`, Wuyi, Zhejiang) for private-label drinkware brands, Amazon FBA sellers, and promotional merch importers.
+Practical freight and carton-cube reference compiled from real export packing specifications at **KovaFlask** (export brand of `Zhejiang Qualflask Industry And Trade Co., Ltd.`, Wuyi, Zhejiang) for private-label drinkware brands, sports clubs, Amazon FBA sellers, and promotional merch importers.
 
 👉 **Interactive Web Tool (Free, No Login):** [Drinkware MOQ, Master-Carton CBM & 20ft/40HQ Container Calculator](https://oemwaterbottles.com/moq-cbm-calculator)
 
